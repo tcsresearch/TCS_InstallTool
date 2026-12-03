@@ -1,3 +1,5 @@
+<img src="https://github.com/tcsresearch/TCS_InstallTool/blob/main/TCS_InstallTool_Logo.jpg">
+
 # TCS_InstallTool
 Provides an easy installer for projects such as ColorEcho, BLING, BRCD, and tmux-configs
 
